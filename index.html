@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Analisis Quick Sort vs Merge Sort</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Analisis Quick Sort vs Merge Sort</h1>
+
+      <div class="control">
+        <label>Jumlah Data</label>
+        <input type="number" id="jumlah" value="20" min="5" max="200" />
+
+        <label>Skenario Data</label>
+        <select id="skenario">
+          <option value="average">Average Case</option>
+          <option value="best">Best Case</option>
+          <option value="worst">Worst Case</option>
+        </select>
+
+        <button onclick="jalankan()">Jalankan Analisis</button>
+      </div>
+
+      <div class="box">
+        <h3>Data Sebelum Sorting</h3>
+        <p id="before">-</p>
+      </div>
+
+      <div class="box">
+        <h3>Data Setelah Quick Sort</h3>
+        <p id="qs-output">-</p>
+        <p id="qs-time"></p>
+        <p id="qs-ops"></p>
+      </div>
+
+      <div class="box">
+        <h3>Data Setelah Merge Sort</h3>
+        <p id="ms-output">-</p>
+        <p id="ms-time"></p>
+        <p id="ms-ops"></p>
+      </div>
+
+      <div class="result">
+        <h3>Kesimpulan</h3>
+        <p id="kesimpulan">-</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
